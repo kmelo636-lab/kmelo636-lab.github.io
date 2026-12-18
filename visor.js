@@ -141,10 +141,10 @@
   }
   async function loadModel(key) {
     if (MODELS[key]) return MODELS[key];
-    if (!SPECS) SPECS = await getJSON('data/specs.json');
-    if (!CAL) CAL = await getJSON('data/calendario.json');
+    if (!SPECS) SPECS = await getJSON('specs.json');
+    if (!CAL) CAL = await getJSON('calendario.json');
     const spec = SPECS.find((s) => s.key === key);
-    const raw = await getJSON('data/' + key + '.json');
+    const raw = await getJSON(key + '.json');
     const T = { dCalendario: toObjs('dCalendario', CAL) };
     Object.keys(raw).forEach((t) => (T[t] = toObjs(t, raw[t])));
     // índices de dimensiones y unión recursiva (copo de nieve)
