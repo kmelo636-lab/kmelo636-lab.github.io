@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portafolio Kevin Melo</title>
+<meta name="description" content="Portafolio de Kevin Melo Mancilla, Analista de Datos especializado en ETL y Power BI: reportes, paneles web y réplicas interactivas con datos ficticios.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+html,:root{color-scheme:light!important}
+:root{--bg:#EDF0F3;--card:#FFFFFF;--line:#E2E8F0;--line2:#CBD5E1;--navy:#0F172A;--ink:#334155;--soft:#64748B;--cyan:#0284C7;--cyan2:#0369A1;--tint:#F0F9FF;--tint2:#E0F2FE}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{color:var(--navy);margin:0;line-height:1.2;letter-spacing:-.01em}
+a{color:var(--cyan)}img{max-width:100%;display:block}
+button,select{font-family:inherit;color:var(--navy)}
+.wrap{max-width:1160px;margin:0 auto;padding-inline:max(4vw,16px)}
+.sec{padding-block:clamp(48px,6vw,80px)}
+.eyebrow{font-size:14px;font-weight:600;color:var(--cyan);margin:0 0 8px}
+.sec h2{font-size:clamp(26px,3vw,34px);font-weight:700}
+.sec .lead{color:var(--soft);margin:10px 0 0;max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:8px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid transparent;cursor:pointer;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn.dark{background:var(--navy);color:#fff}.btn.dark:hover{background:#1E293B}
+.btn.cyan{background:var(--cyan);color:#fff}.btn.cyan:hover{background:var(--cyan2)}
+.btn.line{background:#fff;color:var(--navy);border-color:var(--line2)}.btn.line:hover{border-color:var(--navy)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px}
+:focus-visible{outline:3px solid #7DD3FC;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--navy);text-decoration:none;white-space:nowrap}
+.brand i{display:grid;place-items:center;width:34px;height:34px;border-radius:8px;background:var(--navy);color:#fff;font:700 13px Inter,sans-serif;font-style:normal}
+.top nav{display:flex;align-items:center;gap:2px;overflow-x:auto}
+.top nav a{flex:none;padding:10px 12px;border-radius:8px;color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}
+.top nav a:hover{color:var(--navy);background:#F1F5F9}
+@media(max-width:640px){.top .wrap{flex-wrap:wrap;gap:0;padding-block:6px}.top nav{width:100%}.top .btn{display:none}}
+</style>
+<header class="top"><div class="wrap">
+<a class="brand" href="#inicio"><i>KM</i>Kevin Melo</a>
+<nav aria-label="Principal"><a href="#proyectos">Proyectos</a><a href="#stack">Stack</a><a href="#contacto">Contacto</a></nav>
+<a class="btn dark" href="https://www.linkedin.com/in/kmeloingeco/" style="min-height:40px">LinkedIn</a>
+</div></header>
+
+<main id="home">
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,64px);align-items:center;padding-block:clamp(44px,7vw,88px)}
+.hero h1{font-size:clamp(38px,5.2vw,58px);font-weight:800;letter-spacing:-.03em}
+.hero .title{font-size:clamp(17px,1.8vw,20px);font-weight:600;color:var(--cyan);margin:12px 0 18px}
+.hero .title span{color:var(--line2);margin:0 6px}
+.hero .value{font-size:18px;color:var(--ink);max-width:50ch;margin:0 0 26px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:10px}
+.hero .meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:26px;font-size:14px;color:var(--soft)}
+.hero .meta b{color:var(--navy);font-weight:600}
+.preview{position:relative}
+.preview .frame{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:0 1px 2px rgba(15,23,42,.04),0 24px 48px -16px rgba(15,23,42,.18)}
+.preview .bar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid var(--line);background:#F2F4F6;font-size:12.5px;color:var(--soft)}
+.preview .bar i{width:9px;height:9px;border-radius:50%;background:var(--line2)}.preview .bar span{margin-left:8px}
+.preview img{width:100%;aspect-ratio:16/10.5;object-fit:cover;object-position:top left}
+.chip{position:absolute;left:-18px;bottom:-20px;display:flex;gap:12px;align-items:center;padding:12px 16px;border-radius:12px;background:#fff;border:1px solid var(--line);box-shadow:0 12px 28px -10px rgba(15,23,42,.25)}
+.chip b{font-size:22px;font-weight:800;color:var(--navy);line-height:1}.chip span{font-size:13px;color:var(--soft);line-height:1.35;max-width:20ch}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.chip{left:12px}}
+</style>
+<section class="hero" id="inicio"><div class="wrap">
+<div>
+<h1>Kevin Melo Mancilla</h1>
+<p class="title">Analista de Datos<span>|</span>Especialista en ETL &amp; Power BI</p>
+<p class="value">Transformación de datos operativos crudos en modelos confiables y reportes que anticipan ingresos, controlan la productividad y apoyan las decisiones de negocio.</p>
+<div class="ctas" id="ctas">
+<a class="btn dark" href="https://www.linkedin.com/in/kmeloingeco/"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4v11H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6v5.4h-4v-4.8c0-1.2 0-2.7-1.6-2.7s-1.9 1.3-1.9 2.6v4.9h-4z"/></svg>LinkedIn</a>
+</div>
+<div class="meta"><span><b>4 años</b> en Traza Ltda</span><span>ClaroVTR · Millicom · DIRECTV · OnNet</span><span>Villa Alemana, Chile</span></div>
+</div>
+<div class="preview">
+<div class="frame"><div class="bar"><i></i><i></i><i></i><span>Proyección de Ingresos · réplica con datos ficticios</span></div><img src="img/demo_proyeccion.jpg" alt="Réplica del reporte de proyección de ingresos con datos ficticios"></div>
+</div>
+</div></section>
+
+<style>
+#stack{padding-block:8px 0}
+.stack{display:grid;grid-template-columns:auto repeat(5,minmax(0,1fr));align-items:center;gap:8px;padding:14px}
+.stack>p{margin:0 10px 0 6px;font-size:13px;font-weight:600;color:var(--soft);white-space:nowrap}
+.tech{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;font-weight:600;color:var(--navy);font-size:15px}
+.tech svg{flex:none;width:36px;height:36px;padding:8px;border-radius:9px;background:var(--tint);color:var(--cyan)}
+.also{margin:10px 4px 0;font-size:14px;color:var(--soft)}
+@media(max-width:900px){.stack{grid-template-columns:repeat(2,minmax(0,1fr))}.stack>p{grid-column:1/-1;margin:0 0 2px 6px}}
+</style>
+<section id="stack"><div class="wrap">
+<div class="card stack">
+<p>Stack</p>
+<div class="tech"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>SQL</div>
+<div class="tech"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h10M4 18h6"/><path d="m16 15 3 3-3 3"/></svg>Power Query</div>
+<div class="tech"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg>Python</div>
+<div class="tech"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 20V12M12 20V6M18 20V9"/></svg>Power BI</div>
+<div class="tech"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="6" height="6" rx="1"/><rect x="2" y="2" width="5" height="5" rx="1"/><rect x="17" y="2" width="5" height="5" rx="1"/><rect x="2" y="17" width="5" height="5" rx="1"/><rect x="17" y="17" width="5" height="5" rx="1"/><path d="m7 7 2 2M17 7l-2 2M7 17l2-2M17 17l-2-2"/></svg>Modelado dimensional</div>
+</div>
+<p class="also">También: DAX, Excel avanzado, MySQL, JavaScript y Java (en profundización).</p>
+</div></section>
+
+<style>
+.feat{display:grid;gap:24px;margin-top:30px}
+.tag{font-size:13px;font-weight:600;color:var(--cyan)}
+.fc{overflow:hidden}
+.pipe{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding:26px clamp(18px,3vw,34px);background:#E4E8ED;border-bottom:1px solid var(--line)}
+.step{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 10px}
+.step:not(:last-child)::after{content:"";position:absolute;top:27px;left:calc(50% + 34px);right:calc(-50% + 34px);border-top:2px dashed var(--line2)}
+.step:not(:last-child)::before{content:"";position:absolute;top:22px;right:calc(-50% + 30px);border:6px solid transparent;border-left-color:var(--line2);border-right:0}
+.step i{display:grid;place-items:center;width:56px;height:56px;border-radius:14px;background:#fff;border:1px solid var(--line);color:var(--navy);margin-bottom:10px;box-shadow:0 1px 2px rgba(15,23,42,.05)}
+.step:last-child i{background:var(--navy);border-color:var(--navy);color:#fff}
+.step i svg{width:26px;height:26px}
+.step b{font-size:14px;color:var(--navy)}.step span{font-size:13px;color:var(--soft);line-height:1.4;margin-top:2px}
+.fbody{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:22px 40px;padding:clamp(20px,3vw,32px) clamp(20px,3vw,34px)}
+.fbody h3{font-size:24px;font-weight:700;margin:4px 0 10px}
+.fbody .sum{margin:0;color:var(--ink)}
+.fbody h4{font-size:13px;font-weight:600;color:var(--soft);margin-bottom:4px}
+.fbody p{margin:0}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:6px}
+.kpis div{padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:#F2F4F6}
+.kpis b{display:block;font-size:18px;font-weight:800;color:var(--navy);line-height:1.15}.kpis span{font-size:12.5px;color:var(--soft);line-height:1.35;display:block;margin-top:4px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;align-items:stretch}
+.flow div{position:relative;padding:10px 8px 10px 10px;border:1px solid var(--line);background:#F2F4F6;font-size:12.5px;line-height:1.35;color:var(--soft)}
+.flow div:first-child{border-radius:10px 0 0 10px}.flow div:last-child{border-radius:0 10px 10px 0;background:var(--tint);border-color:#BAE6FD}
+.flow div+div{border-left:0}
+.flow b{display:block;color:var(--navy);font-size:13px;font-weight:600;margin-bottom:2px}
+@media(max-width:860px){.fbody{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){.pipe{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}.step:nth-child(2)::after,.step:nth-child(2)::before{display:none}.kpis{grid-template-columns:minmax(0,1fr)}}
+.more{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px;margin-top:18px}
+.more a{display:flex;flex-direction:column;gap:2px;padding:16px 18px;text-decoration:none;color:inherit;transition:border-color .15s}
+.more a:hover{border-color:var(--cyan)}
+.more small{font-size:12.5px;font-weight:600;color:var(--cyan)}.more b{color:var(--navy);font-size:15.5px}.more span{font-size:14px;color:var(--soft)}
+</style>
+<section class="sec" id="proyectos" style="padding-top:clamp(48px,6vw,72px)"><div class="wrap">
+<p class="eyebrow">Proyectos</p>
+<h2>Reportes y paneles destacados</h2>
+<p class="lead">Desde la fuente de datos hasta el reporte. Las réplicas interactivas usan datos ficticios con la misma estructura de los reportes originales.</p>
+<div class="feat" id="feat"></div>
+<h3 style="font-size:19px;margin-top:44px">Más proyectos</h3>
+<div class="more" id="more"></div>
+</div></section>
+
+</main>
+<style>
+.cbar{background:#0B0F19;color:#CBD5E1}
+.cbar .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 32px;padding-block:22px}
+.cbar b.n{color:#fff;font-weight:700;font-size:16px}
+.cbar ul{display:flex;flex-wrap:wrap;gap:10px 28px;list-style:none;margin:0;padding:0}
+.cbar li{display:flex;align-items:center;gap:10px;font-size:15px}
+.cbar svg{flex:none;width:18px;height:18px;color:#38BDF8}
+.cbar a,.cbar span{color:#fff;text-decoration:none;font-weight:500;overflow-wrap:anywhere}.cbar a:hover{color:#7DD3FC}
+footer{background:#0B0F19;color:#64748B;border-top:1px solid #1E293B;padding:14px 16px;text-align:center;font-size:13px;margin:0}
+</style>
+<section class="cbar" id="contacto" aria-label="Contacto"><div class="wrap">
+<b class="n">Contacto</b>
+<ul>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>kmelo636@gmail.com</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>+56 9 6373 1597</span></li>
+<li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4v11H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6v5.4h-4v-4.8c0-1.2 0-2.7-1.6-2.7s-1.9 1.3-1.9 2.6v4.9h-4z"/></svg><a href="https://www.linkedin.com/in/kmeloingeco/">linkedin.com/in/kmeloingeco</a></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Villa Alemana, Chile</span></li>
+</ul>
+</div></section>
+
+
+<style>
+#caso{display:none}body.case #home{display:none}body.case #caso{display:block}
+.cs-head{background:#fff;border-bottom:1px solid var(--line)}
+.cs-head .wrap{padding-block:clamp(26px,4vw,44px)}
+.back{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:15px;text-decoration:none}
+.cs-head h1{font-size:clamp(28px,3.6vw,40px);font-weight:800;letter-spacing:-.02em;margin:6px 0 10px}
+.cs-head p.s{margin:0 0 20px;color:var(--soft);font-size:17px;max-width:72ch}
+.cs-head .flow{max-width:760px;margin-bottom:18px}
+.jump{display:flex;flex-wrap:wrap;gap:8px}
+.cs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;padding-block:28px 56px}
+.cs>section{padding:22px 24px}
+.cs h3{font-size:18px;font-weight:700;margin-bottom:8px}
+.cs p{margin:0}.cs ul,.cs ol{margin:0;padding-left:20px}.cs li{margin-bottom:5px}
+.cs .full{grid-column:1/-1}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}
+.gallery figure{margin:0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.gallery figcaption{padding:8px 12px;font-size:13.5px;color:var(--soft);border-top:1px solid var(--line)}
+.rowh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px;margin-bottom:12px}.rowh p{color:var(--soft);font-size:14px}
+.model{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:16px}
+.model h4{font-size:13px;color:var(--soft);font-weight:600;margin-bottom:8px}
+.tbls{display:flex;flex-wrap:wrap;gap:8px}
+.tbl{border:1px solid var(--line);border-radius:8px;overflow:hidden;font-size:12.5px;min-width:150px;flex:1 1 150px}
+.tbl b{display:block;padding:6px 10px;background:var(--navy);color:#fff;font-size:13px}.tbl.d b{background:var(--cyan)}
+.tbl span{display:block;padding:6px 10px;color:var(--soft);line-height:1.5}
+.rels{display:flex;flex-wrap:wrap;gap:6px;font-size:13px}.rels span{padding:4px 10px;border-radius:20px;background:#F1F5F9;color:var(--ink)}
+details.m{border:1px solid var(--line);border-radius:10px;margin-bottom:8px;background:#fff}
+details.m summary{cursor:pointer;padding:10px 14px;font-weight:600;color:var(--navy);font-size:14.5px;min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+details.m summary small{color:var(--soft);font-weight:500}
+details.m pre{margin:0;padding:12px 14px;background:#0F172A;color:#E2E8F0;font:13px/1.6 ui-monospace,Consolas,monospace;overflow-x:auto;border-radius:0 0 10px 10px;white-space:pre}
+.vt{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:14px}
+.vt button{flex:none;min-height:40px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:#fff;font-weight:600;font-size:14px;cursor:pointer}
+.vt button[aria-selected=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.vb{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:22px;align-items:start}.vb.noimg{grid-template-columns:minmax(0,1fr)}
+.vb figure{margin:0;border:1px solid var(--line);border-radius:10px;overflow:hidden}.vb h4{font-size:17px;margin-bottom:8px}.vb ul{margin:0;padding-left:20px}.vb li{margin-bottom:6px}
+.vb.noimg>div{background:#F2F4F6;border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.cs-body{display:contents}
+.cs-body>section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px}
+.cs-body>section h2{font-size:18px}
+.cs-body>section.cs-full{grid-column:1/-1}
+.flowb{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.flowb div{border:1px solid var(--line);border-radius:10px;padding:12px;background:#F2F4F6}
+.flowb span{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;font-size:12px;font-weight:700;margin-bottom:6px}
+.flowb b{display:block;color:var(--navy);font-size:14.5px}.flowb p{font-size:13px;color:var(--soft);margin:4px 0 0}
+@media(max-width:800px){.cs,.model{grid-template-columns:minmax(0,1fr)}.vb{grid-template-columns:minmax(0,1fr)}.flowb{grid-template-columns:minmax(0,1fr)}}
+</style>
+<article id="caso"><div id="caso-in"></div></article>
+
+<footer>© 2026 Kevin Melo Mancilla · Analista de Datos</footer>
+
+<style>
+/* réplica estilo Power BI */
+.pb{color-scheme:light;border:1px solid #E2E8F0;border-radius:10px;overflow:hidden;background:#EAEAEA;font:13px/1.4 "Segoe UI",Inter,sans-serif;color:#252423}
+.pb-load,.pb-empty{padding:40px;text-align:center;color:#605E5C;margin:0}
+.pb-frame{display:flex;flex-direction:column}
+.pb-head{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#0F172A;color:#fff;padding:10px 16px}
+.pb-head h4{font:600 17px "Segoe UI",Inter,sans-serif;color:#fff}.pb-head span{font-size:12px;color:#C8CDD2}
+.pb-canvas{display:grid;grid-template-columns:180px minmax(0,1fr);gap:10px;padding:10px;background:#F3F2F1}
+.pb-slicers{display:flex;flex-direction:column;gap:10px}
+.pb-sl{display:block;background:#fff;border:0;margin:0;padding:8px 10px;border-radius:2px;box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.pb-sl legend,.pb-sl span{float:left;width:100%;font-size:12px;font-weight:600;color:#252423;padding:0;margin-bottom:4px}
+.pb-sl select{color:#252423;width:100%;min-height:36px;font:14px "Segoe UI",Inter,sans-serif;border:1px solid #8A8886;border-radius:2px;background:#fff;padding:0 6px}
+.pb-seg{display:flex;flex-wrap:wrap;gap:4px;clear:both}
+.pb-seg button{color:#252423;flex:1;min-height:34px;border:1px solid #8A8886;background:#fff;font:13px "Segoe UI",Inter,sans-serif;cursor:pointer;padding:0 6px}
+.pb-seg button[aria-pressed=true]{background:#0F172A;color:#fff;border-color:#0F172A}
+.pb-main{display:flex;flex-direction:column;gap:10px}
+.pb-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.pb-card{background:#fff;padding:12px 10px;text-align:center;box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.pb-card b{display:block;font:600 24px/1.2 "Segoe UI",Inter,sans-serif;color:#0F172A}.pb-card span{font-size:12px;color:#605E5C}
+.pb-grid2{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:10px}
+.pb-v{background:#fff;padding:8px 10px;box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.pb-v h5{margin:0 0 4px;font:600 13px "Segoe UI",Inter,sans-serif;color:#252423}
+.pb-full_top,.pb-full_bottom,.pb-full_both{grid-column:span 10}.pb-left_top{grid-column:span 6}.pb-right_top{grid-column:span 4}.pb-left_bottom,.pb-right_bottom{grid-column:span 5}
+.pb-body{height:230px}.pb-full_both .pb-body{height:auto;max-height:470px}
+.pb-body:has(.pb-tw){height:auto}
+.pb-tw{max-height:300px;overflow:auto}.pb-full_both .pb-tw{max-height:460px}
+.pb-v table{width:100%;border-collapse:collapse;font-size:12.5px}
+.pb-v th{position:sticky;top:0;background:#fff;text-align:left;font-weight:600;border-bottom:2px solid #0F172A;padding:6px 8px;white-space:nowrap}
+.pb-v td{padding:5px 8px;border-bottom:1px solid #EDEBE9;white-space:nowrap}.pb-v .n{text-align:right}.pb-v td.bad{color:#C4314B;font-weight:600}
+.pb-v tfoot td{font-weight:700;border-top:1px solid #8A8886;border-bottom:0;background:#FAFAFA;position:sticky;bottom:0}
+.pb-note{margin:6px 0 0;font-size:12px;color:#605E5C}
+.pb-ax{font:11px "Segoe UI",Inter,sans-serif;fill:#605E5C}.pb-lbl{font:10.5px "Segoe UI",Inter,sans-serif;fill:#252423}.pb-grid{stroke:#EDEBE9}
+.pb-tabs{display:flex;gap:2px;overflow-x:auto;background:#fff;border-top:1px solid #D2D0CE;padding:0 8px}
+.pb-tabs button{flex:none;min-height:40px;padding:0 14px;border:0;border-bottom:3px solid transparent;background:none;font:13px "Segoe UI",Inter,sans-serif;color:#605E5C;cursor:pointer}
+.pb-tabs button[aria-current=page]{color:#252423;font-weight:600;border-bottom-color:#0284C7}
+.pb-index{background:#0F172A;color:#E6E9EC;padding:clamp(24px,4vw,48px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px;align-items:center;min-height:380px}
+.pb-index h4{font:600 26px/1.2 "Segoe UI",Inter,sans-serif;color:#fff}.pb-index p{color:#7DD3FC;margin:8px 0 14px}.pb-index small{color:#A9B2BA}
+.pb-nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.pb-nav button{min-height:54px;border:1px solid #334155;background:#1E293B;color:#fff;font:600 14px "Segoe UI",Inter,sans-serif;border-radius:4px;cursor:pointer;text-align:left;padding:0 14px}
+.pb-nav button:hover{background:#fff;color:#0F172A}
+@media(max-width:760px){.pb-canvas{grid-template-columns:minmax(0,1fr)}.pb-slicers{flex-direction:row;flex-wrap:wrap}.pb-sl{flex:1 1 140px}
+.pb-left_top,.pb-right_top,.pb-left_bottom,.pb-right_bottom{grid-column:span 10}.pb-index{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<script src="js/visor.js"></script>
+<script>
+{
+/* Enlaces del encabezado: agregue aquí la URL de GitHub y del CV para mostrar sus botones. */
+const LINKS = { github: '', cv: '' };
+
+const P = [
+ {id:'proyeccion', cat:'Power BI', client:'ClaroVTR', title:'Proyección de Ingresos y Facturación', img:'img/fact.jpg', demo:'proyeccion', pages:'5 páginas',
+  short:'Proyección diaria del ingreso por precio y cantidad, comparada con la facturación del cliente al cierre.', tools:['Power BI','DAX','Power Query','SQL'],
+  summary:'Modelo que estima el ingreso del proyecto desde la producción diaria y lo contrasta con la facturación real, para anticipar el resultado del mes.',
+  problem:'La facturación del cliente se emite con desfase, por lo que la operación no conocía su ingreso real hasta semanas después de ejecutado el trabajo.',
+  solution:'Desarrollo de un modelo de proyección basado en las reglas de facturación del mandante (precio por cantidad), con tablas de hechos de proyección y facturación, dimensiones de zona, plataforma y calendario, y un selector de unidad de monto.',
+  features:['Proyección frente a facturación, evolución mensual y porcentaje de variación.','Facturación por plataforma y por zona.','Proyección semanal y diaria con técnicos, producción promedio y cierre estimado del mes.','Selector de unidad de monto ($, M$, MM$).'],
+  result:'La información de facturación queda disponible con 2 semanas de anticipación respecto de la facturación emitida por el cliente, para el cálculo preliminar del resultado operacional.',
+  gallery:[['img/fact.jpg','Proyección frente a facturación por mes (reporte real, difuminado)']]},
+ {id:'productividad', cat:'Power BI', client:'ClaroVTR', title:'Productividad y Asistencia', img:'img/prod.jpg', demo:'productividad', pages:'15 páginas',
+  short:'Control diario de la producción y asistencia de los técnicos frente a la meta.', tools:['Power BI','DAX','Power Query'],
+  summary:'Reporte de seguimiento de la producción del día y del mes por técnico, tecnología de red, zona y empresa prestadora de servicios.',
+  problem:'La operación necesitaba controlar a diario la producción y la asistencia de los técnicos y detectar a tiempo los desvíos frente a la meta.',
+  solution:'Diseño de un reporte con índice de navegación, medidas de producción promedio, meta ponderada por plataforma, asistencia y móvil equivalente.',
+  features:['Técnicos presentes y producción promedio por día frente a la meta.','Resumen mensual por plataforma.','Productividad por técnico y supervisor.','Participación y evaluación por empresa prestadora.'],
+  result:'Detección oportuna de días, zonas y técnicos bajo la meta, como respaldo de la gestión diaria de la dotación.',
+  gallery:[['img/prod.jpg','Técnicos presentes y producción diaria (reporte real, difuminado)']]},
+ {id:'calidad', cat:'Power BI', client:'ClaroVTR', title:'Calidad Consolidada', img:'img/calidad.jpg', demo:'calidad', pages:'13 páginas',
+  short:'Seguimiento de los trabajos repetidos por actividad, zona, supervisor y técnico.', tools:['Power BI','DAX','Power Query'],
+  summary:'Reporte que mide la calidad del servicio desde lo diario hasta lo acumulado del mes, con detalle hasta el técnico.',
+  problem:'Los trabajos que deben repetirse por fallas afectan los indicadores de calidad exigidos por el cliente y debían controlarse en todos los niveles de la operación.',
+  solution:'Desarrollo de un modelo con dos tablas de hechos (calidad por zona y por técnico), calendario en DAX y medidas de calidad diaria, mensual y acumulada.',
+  features:['Calidad diaria y mensual frente a la meta.','Calidad acumulada del mes por zona.','Repetición por actividad.','Calidad por supervisor y técnico.'],
+  result:'Identificación de dónde se concentran las fallas, con detalle por técnico para el seguimiento en terreno y la aplicación de las sanciones que correspondan.',
+  gallery:[['img/calidad.jpg','Calidad acumulada y anual (reporte real, difuminado)']]},
+ {id:'millicom', cat:'Power BI', client:'Millicom (ex Telefónica Chile)', title:'Atención al Cliente y Planta Externa', img:'img/m_pext.jpg', demo:'millicom', pages:'17 páginas',
+  short:'Proyección, valorización e indicadores de calidad de dos proyectos con reglas de pago distintas.', tools:['Power BI','DAX','Power Query','SQL'],
+  summary:'Reporte con una sección por proyecto que proyecta y valoriza los ingresos y mide la productividad y la calidad que afectan la facturación.',
+  problem:'Los proyectos de atención al cliente en domicilio y de planta externa se facturan con reglas distintas y la operación necesitaba anticipar ingresos y controlar los indicadores que afectan el pago.',
+  solution:'Modelo con valorización por puntos de baremo, proyección por tipo de trabajo, facturación por proyecto e indicadores de calidad en formato largo.',
+  features:['Proyección y facturación de atención al cliente por servicio.','Productividad en puntos de baremo por técnico-día.','Indicadores exigidos por el cliente: infancias, averías, completitud y velocidad.','Proyección y productividad semanal de planta externa.'],
+  result:'Anticipación de los ingresos de ambos proyectos y vínculo directo entre cada indicador y su efecto en la facturación.',
+  gallery:[['img/m_atc.jpg','Proyección de atención al cliente (reporte real, difuminado)'],['img/m_pext.jpg','Proyección de planta externa (reporte real, difuminado)']]},
+ {id:'onnet', cat:'Power BI', client:'OnNet', title:'Facturación y Tickets', img:'img/demo_onnet.jpg', demo:'onnet', pages:'6 páginas',
+  short:'Facturación por ticket, proyección del cierre del mes y validación antes del cobro.', tools:['Power BI','DAX','Power Query'],
+  summary:'Reporte que calcula la facturación diaria y mensual por agencia y técnico, proyecta el mes según los días hábiles y revisa cada ticket.',
+  problem:'El proyecto se paga por ticket gestionado, por lo que la operación necesitaba proyectar el ingreso del mes y validar cada ticket antes de cobrarlo.',
+  solution:'Desarrollo de medidas de facturación validada, días trabajados y días hábiles para proyectar el cierre, y una página de validación con la diferencia entre ejecución y cierre de cada ticket.',
+  features:['Facturación diaria y por agencia.','Proyección mensual según días hábiles.','Facturación por técnico.','Validación de tickets observados o rechazados.'],
+  result:'Anticipación del ingreso del mes y detección de tickets con diferencias antes de la facturación.',
+  gallery:[]},
+ {id:'seguridad', cat:'Power BI', client:'Traza · todos los proyectos', title:'Gestión de Seguridad en Terreno', img:'img/ast.jpg', demo:'seguridad', pages:'6 páginas',
+  short:'Cumplimiento de los formularios de seguridad por proyecto, supervisor y técnico.', tools:['Power BI','DAX','Integración de formularios'],
+  summary:'Reporte que integra los formularios de seguridad con las actividades ejecutadas para medir el cumplimiento en toda la empresa.',
+  problem:'Prevención de riesgos necesitaba verificar, en todos los proyectos, que cada actividad en terreno contara con sus formularios de seguridad firmados.',
+  solution:'Integración de los formularios con la dotación y medidas de cumplimiento frente a la meta, con buscadores por supervisor y técnico.',
+  features:['Análisis seguro de trabajo, charlas, revisión de protección personal y visitas a terreno.','Cumplimiento mensual frente a la meta.','Estado por proyecto, supervisor y técnico.'],
+  result:'Cumplimiento de seguridad visible en toda la empresa y apoyo directo a las auditorías de prevención de riesgos.',
+  gallery:[['img/ast.jpg','Formularios frente a actividades (reporte real, difuminado)']]},
+ {id:'gestion', cat:'Panel web', client:'ClaroVTR y DIRECTV', title:'Panel de Control de Gestión', img:'img/gestion/resumen.jpg', pages:'9 vistas',
+  short:'Resultado operacional semanal: ingresos, costos y desempeño de cada técnico en un solo panel.', tools:['HTML','JavaScript','Python','SheetJS'],
+  summary:'Panel web autocontenido que integra ingresos, costos y resultado operacional por semana, centro de costo, tecnología de red y técnico.',
+  problem:'Se necesitaba ver en un solo lugar la rentabilidad semanal del proyecto, cruzando ingresos, costos y desempeño de más de un centenar de técnicos.',
+  solution:'Desarrollo de punta a punta: extracción con Python, validación y modelado en el navegador, y publicación en un panel de 9 vistas con filtros, exportación a Excel y acceso restringido para los costos del personal administrativo.',
+  features:['Resultado operacional en cascada.','Proyección del mes, ingresos y costos por centro de costo y por cuenta.','Indicadores por técnico y alertas por desvío.','Vista del personal administrativo con acceso restringido y costos cifrados.'],
+  result:'Apoyo a la toma de decisiones dentro de cada período, sin esperar el cierre contable.',
+  gallery:[]},
+ {id:'directv', cat:'Panel web', client:'DIRECTV', title:'Proyección de Ingresos e Incentivos', img:'img/d_resumen.jpg', pages:'5 vistas',
+  short:'Pagos e incentivos por desempeño para la puesta en marcha de la operación domiciliaria.', tools:['JavaScript','SQL','MySQL'],
+  summary:'Panel de pagos e incentivos según el desempeño diario de la operación, con análisis de presupuestos e ingresos.',
+  problem:'La puesta en marcha de la operación domiciliaria requería controlar los ingresos y dar seguimiento a los indicadores de desempeño de los técnicos.',
+  solution:'Apoyo en la implementación con análisis de presupuestos e ingresos, y desarrollo de un panel conectado a la base MySQL de órdenes de trabajo.',
+  features:['Órdenes, valor, incentivo y total por período y por técnico.','Ingresos por tipo de negocio y actividad.','Evaluación de tiempo de atención, calidad y tramos de pago.'],
+  result:'Cálculo transparente de pagos e incentivos y seguimiento del presupuesto desde el inicio de la operación.',
+  gallery:[]},
+ {id:'comando', cat:'Panel web', client:'Traza · Centro de Comando', title:'Control de Centro de Comando', img:'img/comando.jpg', pages:'Aplicación interna',
+  short:'Registro y análisis de las novedades del turno con número de caso único.', tools:['JavaScript','Gestión de roles'],
+  summary:'Aplicación de registro y análisis de las novedades de cada turno, con permisos según el rol de cada usuario.',
+  problem:'Las novedades del turno (atrasos, técnicos sin producción, casos escalados e inicios tardíos) se registraban en planillas dispersas y sin seguimiento.',
+  solution:'Desarrollo de una aplicación con formularios por tipo de caso, cálculo automático del cumplimiento, edición y carga masiva.',
+  features:['Registro de eventualidades, técnicos sin producción, casos escalados e inicios tardíos.','Cumplimiento automático de cada caso.','Análisis por motivo, zona y supervisor.'],
+  result:'Trazabilidad completa de cada caso y análisis de las causas más frecuentes.',
+  gallery:[]},
+ {id:'etl', cat:'ETL', client:'Todos los proyectos', title:'Ingeniería de Datos (ETL)', img:'img/etl.jpg', pages:'Procesos',
+  short:'Extracción, validación y transformación que alimentan cada reporte y panel.', tools:['Python','SQL','Power Query','JavaScript'],
+  summary:'Antes de cada reporte hay un proceso de extracción, transformación y carga que convierte archivos dispersos en un modelo confiable.',
+  problem:'Los datos llegan desde exportaciones de la plataforma de órdenes, la facturación del mandante, costos, dotación y bases MySQL, con formatos y calidades distintas.',
+  solution:'Procesos repetibles que extraen, validan, transforman y publican los datos en modelos estrella y paneles.',
+  features:['Script Python que reúne los libros de OneDrive y publica un índice de archivos.','Validación de columnas obligatorias, registros vacíos y RUT normalizados.','Un archivo por mes: si hay dos, se usa el más reciente y queda un aviso.','Calendario con días hábiles y feriados de Chile.','Tablas de hechos y dimensiones en Power Query.','Cifrado AES-256 de los costos del personal administrativo.'],
+  result:'Datos consistentes entre reportes y actualizaciones sin pasos manuales.', etl:true, gallery:[]}
+];
+
+
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+
+const FEAT = {
+  gestion: { flow: [['Fuente', 'Libros de ingresos y costos'], ['ETL', 'Python y JavaScript'], ['Modelo', 'Hechos semanales por técnico y cuenta'], ['Panel web', 'HTML · 9 vistas']],
+    kpi: [['9 vistas', 'resultado, proyección, costos y alertas'], ['Semanal', 'resultado operacional por técnico'], ['Acceso restringido', 'costos administrativos cifrados']],
+    btn: [['Ver Vistas del Panel', '#proyecto-gestion'], ['Ver Proceso ETL', '#proyecto-etl']] },
+  proyeccion: { flow: [['Fuente', 'Órdenes y facturación del cliente'], ['ETL', 'Power Query y SQL'], ['Modelo estrella', '2 hechos · 4 dimensiones'], ['Dashboard', 'Power BI · 5 páginas']],
+    kpi: [['2 semanas', 'de anticipación sobre la facturación del cliente'], ['Precio × cantidad', 'reglas de pago del mandante'], ['Diario', 'cierre del mes proyectado']] },
+  calidad: { flow: [['Fuente', 'Órdenes repetidas y dotación'], ['ETL', 'Power Query'], ['Modelo estrella', '2 hechos · 5 dimensiones'], ['Dashboard', 'Power BI · 13 páginas']],
+    kpi: [['Día → mes', 'calidad diaria, mensual y acumulada'], ['Técnico', 'detalle para supervisores'], ['Meta', 'desvíos visibles al instante']] },
+  seguridad: { flow: [['Fuente', 'Formularios de seguridad y dotación'], ['ETL', 'Power Query'], ['Modelo estrella', 'Formularios, técnicos y calendario'], ['Dashboard', 'Power BI · 6 páginas']],
+    kpi: [['4 formularios', 'análisis seguro, charlas, protección personal y visitas'], ['Toda la empresa', 'cumplimiento por proyecto'], ['Técnico', 'estado de firma individual']] },
+};
+const flowHtml = (f) => `<div class="flow" role="list" aria-label="Flujo de datos">${f.map(([a, b]) => `<div role="listitem"><b>${esc(a)}</b>${esc(b)}</div>`).join('')}</div>`;
+
+// botones opcionales del encabezado
+if (LINKS.github) $('#ctas').insertAdjacentHTML('beforeend', `<a class="btn line" href="${esc(LINKS.github)}"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>GitHub</a>`);
+if (LINKS.cv) $('#ctas').insertAdjacentHTML('beforeend', `<a class="btn line" href="${esc(LINKS.cv)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h9l4 4v14H6z"/><path d="M9 13h6M9 17h6"/></svg>Ver CV</a>`);
+
+const ICON = [
+  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>',
+  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 5h18l-7 8v6l-4 2v-8z"/></svg>',
+  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="9" y="9" width="6" height="6" rx="1"/><rect x="2" y="2" width="5" height="5" rx="1"/><rect x="17" y="2" width="5" height="5" rx="1"/><rect x="2" y="17" width="5" height="5" rx="1"/><rect x="17" y="17" width="5" height="5" rx="1"/><path d="m7 7 2 2M17 7l-2 2M7 17l2-2M17 17l-2-2"/></svg>',
+  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 17v-4M12 17V7M17 17v-7"/></svg>'];
+$('#feat').innerHTML = Object.keys(FEAT).map((id) => {
+  const p = P.find((x) => x.id === id), f = FEAT[id];
+  return `<article class="card fc"><div class="pipe" role="list" aria-label="Flujo de datos">${f.flow.map(([a, b], i) => `<div class="step" role="listitem"><i>${ICON[i]}</i><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join('')}</div>
+  <div class="fbody"><div><span class="tag">${esc(p.client)}</span><h3>${esc(p.title)}</h3><p class="sum">${esc(p.summary)}</p>
+  <div class="acts">${(f.btn || [['Ver Dashboard Interactivo', '#demo-' + id], ['Ver Código / Documentación', '#doc-' + id]]).map(([t, h], k) => `<a class="btn ${k ? 'line' : 'cyan'}" href="${h}">${esc(t)}</a>`).join('')}</div></div>
+  <div><h4>Problema de negocio</h4><p>${esc(p.problem)}</p><h4 style="margin-top:18px">Impacto</h4><div class="kpis">${f.kpi.map(([a, b]) => `<div><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join('')}</div></div></div></article>`;
+}).join('');
+$('#more').innerHTML = P.filter((p) => !FEAT[p.id]).map((p) => `<a class="card" href="#proyecto-${p.id}"><small>${esc(p.cat)} · ${esc(p.client)}</small><b>${esc(p.title)}</b><span>${esc(p.short)}</span></a>`).join('');
+
+const ETL = `<section class="cs-full"><h3>Flujo de datos</h3><div class="flowb">${['Fuentes|Plataforma de órdenes, facturación, costos, dotación y MySQL','Extracción|Python y consultas SQL','Validación|Columnas, vacíos, RUT y archivo más reciente por mes','Transformación|Power Query, DAX y JavaScript','Publicación|Power BI y paneles web'].map((s,i)=>{const [a,b]=s.split('|');return `<div><span>${i+1}</span><b>${a}</b><p>${b}</p></div>`}).join('')}</div></section>
+<section><h3>Panel de Control de Gestión</h3><ol><li>Un script Python lee los libros de costos e ingresos desde OneDrive y publica un índice de archivos.</li><li>El panel carga cada libro y valida las columnas obligatorias de cada hoja.</li><li>Descarta registros sin semana o sin días trabajados, normaliza los RUT y revisa la semana anterior por técnico, plataforma y zona.</li><li>Combina los meses y deja un registro de avisos.</li><li>Calcula días hábiles con feriados y modela ingresos, costos y resultado por semana.</li></ol></section>
+<section><h3>Modelos Power BI</h3><ol><li>Power Query une las exportaciones de órdenes, facturación y dotación.</li><li>Limpia tipos, códigos de actividad y nombres.</li><li>Separa tablas de hechos (Fact_) y dimensiones (Dim_) en un modelo estrella.</li><li>Calendario en DAX con semanas, meses y días hábiles.</li><li>Medidas DAX de proyección, baremos, calidad y asistencia.</li></ol></section>
+`;
+
+
+
+const VIEWS = {
+ gestion: {filters:'Técnico (nombre o RUT), período, semana, centro de costo, empresa (ClaroVTR o DIRECTV), estado del técnico (operativo o inoperativo), plataforma, cargo y unidad de montos ($, M$, MM$).',
+  extra:['Exportación a Excel en cada tabla de detalle.','Vista del personal administrativo protegida con usuario y contraseña, con los costos cifrados.','Aviso de confidencialidad de uso interno.'],
+  v:[
+  ['Resumen Mensual','img/gestion/resumen.jpg',['Ingresos, costos y resultado operacional del mes, con las semanas cargadas.','Cascada desde los ingresos hasta el resultado, por agrupación de costo.','Resumen semanal: días, técnicos, ingresos por cliente, incentivos, margen y producción promedio en unidades generadoras de ingreso.','Evolución semanal y distribución por categoría de técnico.']],
+  ['Resultado Operacional','img/gestion/resultado.jpg',['Técnicos con resultado bajo su costo e ingreso por día efectivo.','Cascada del resultado operacional.','Resultado y margen por centro de costo y por categoría de técnico.']],
+  ['Proyección del Mes','img/gestion/proyeccion.jpg',['Ingreso, costo y resultado proyectados al cierre, junto al avance real a la fecha.','Real frente a proyectado por semana.','Costo proyectado por agrupación y escenarios de ingreso del cliente.','Proyección por técnico con su categoría proyectada.']],
+  ['Ingresos','img/gestion/ingresos.jpg',['Ingreso total por fuente: ClaroVTR, DIRECTV e incentivos adicionales.','Ingreso promedio por técnico y técnicos sin ingreso.','Ingreso por semana, centro de costo, plataforma y zona.','Tendencia de cada técnico (sube, estable o baja) y detalle con órdenes, producción, calidad y asistencia.']],
+  ['Costos','img/gestion/costos.jpg',['Costo total, costo fijo, costo por día efectivo y días perdidos.','Costo por centro de costo, por semana (fijo y variable) y por agrupación.','Distribución y desglose por cuenta contable.']],
+  ['KPI Técnico','img/gestion/productividad.jpg',['Producción promedio, calidad y asistencia por plataforma.','Técnicos sobre y bajo la meta de producción y de calidad por semana.','Asistencia y días efectivos por semana.','Evolución de cada técnico (mejora, estable o empeora) y su ubicación según producción y calidad.']],
+  ['Detalle por Técnico','img/gestion/tecnicos.jpg',['Ingreso, costo, resultado y margen de cada técnico.','Ficha individual comparada con el promedio de su centro de costo y del equipo.','Evolución semanal con días trabajados, licencias, vacaciones, producción y calidad.','Costo por agrupación y principales cuentas del técnico.']],
+  ['Alertas','img/gestion/alertas.jpg',['Técnicos en alerta y relación entre costo variable e ingreso del equipo.','Exceso sobre el margen del equipo y principal cuenta de desvío.','Alertas por centro de costo y nivel (sin ingreso, alta y media).','Detalle por técnico y cuenta con desvío.']],
+  ['BackOffice','img/gestion/backoffice.jpg',['Acceso restringido con usuario y contraseña.','Costo del personal administrativo, cantidad de personas y costo promedio.','Costo por agrupación, cargo y semana, y su distribución por técnico.','Costo por persona (vacaciones, gastos del personal, bonos, horas extra, combustible y vehículos) y detalle por cuenta.']]]},
+ directv: {filters:'Período, año y unidad de montos.', extra:['Datos desde la base MySQL de órdenes de trabajo del proyecto.','Exportación a Excel de cada tabla.','Satisfacción del cliente considerada al 100% mientras no existe el dato de encuesta.'],
+  v:[
+  ['Resumen','img/d_resumen.jpg',['Resumen por período: órdenes de trabajo, valor, incentivo por indicadores y total.','Pagos por técnico del período seleccionado.']],
+  ['Actividad y Negocio','img/d_negocio.jpg',['Valor por tipo de negocio: internet, televisión postpago, televisión prepago y edificios.','Total por negocio (valor más incentivo).','Valor por actividad.']],
+  ['Evaluación KPI',null,['Evaluación de cada técnico en tiempo de atención y calidad.','Asignación del tramo de pago según el desempeño.']],
+  ['Parámetros',null,['Valores por actividad y tramos de incentivo que usa el cálculo de pagos.']],
+  ['Reportes',null,['Reportes de pagos e incentivos listos para exportar.']]]},
+ comando: {filters:'Permisos según el rol de cada usuario.', extra:['Número de caso único por tipo de registro.','Cada tipo de registro se guarda en su propia tabla.'],
+  v:[
+  ['Registrar','img/comando.jpg',['Eventualidades: atrasos, ausencias, siniestros, reuniones y otras novedades del turno.','Productividad cero: técnicos sin producción en el día y las órdenes que derivaron.','Casos escalados y excepciones.','Inicio tardío: primera ejecución del día, con cumplimiento calculado automáticamente.']],
+  ['Edición',null,['Corrección de registros existentes, buscados por su número de caso.']],
+  ['Análisis',null,['Análisis de los casos por motivo, zona y supervisor.']],
+  ['Datos',null,['Consulta de todos los registros por tipo.']],
+  ['Carga masiva',null,['Ingreso de varios registros a la vez.']],
+  ['Dotación',null,['Técnicos y supervisores usados en los formularios.']]]}
+};
+
+function viewsHtml(id) {
+  const V = VIEWS[id]; if (!V) return '';
+  return `<section class="cs-full"><h3>Vistas del panel</h3><div class="vt" role="tablist">${V.v.map((x, i) => `<button type="button" role="tab" data-v="${i}" aria-selected="${i === 0}">${esc(x[0])}</button>`).join('')}</div><div id="vbody"></div></section>
+  <section><h3>Filtros</h3><p>${esc(V.filters)}</p></section><section><h3>Funciones</h3><ul>${V.extra.map((e) => `<li>${esc(e)}</li>`).join('')}</ul></section>`;
+}
+function showView(id, i) {
+  const x = VIEWS[id].v[i];
+  document.querySelectorAll('.vt button').forEach((b) => b.setAttribute('aria-selected', String(+b.dataset.v === i)));
+  $('#vbody').innerHTML = `<div class="vb${x[1] ? '' : ' noimg'}">${x[1] ? `<figure><img src="${x[1]}" alt="Vista ${esc(x[0])} con cifras y nombres difuminados"></figure>` : ''}<div><h4>${esc(x[0])}</h4><ul>${x[2].map((l) => `<li>${esc(l)}</li>`).join('')}</ul></div></div>`;
+}
+let SPECS = null;
+async function docHtml(key) {
+  try { SPECS = SPECS || await (await fetch('data/specs.json')).json(); } catch (e) { return '<p>No se pudo cargar la documentación.</p>'; }
+  const s = SPECS.find((x) => x.key === key); if (!s) return '';
+  const tb = (t, cls) => `<div class="tbl ${cls}"><b>${esc(t)}</b><span>${s.tables[t].map(esc).join(' · ')}</span></div>`;
+  const facts = Object.keys(s.tables).filter((t) => t.startsWith('f')), dims = Object.keys(s.tables).filter((t) => t.startsWith('d'));
+  const groups = {}; s.measures.forEach((m) => (groups[m[0]] = groups[m[0]] || []).push(m));
+  return `<div class="model"><div><h4>Tablas de hechos</h4><div class="tbls">${facts.map((t) => tb(t, '')).join('')}</div></div><div><h4>Dimensiones</h4><div class="tbls">${dims.map((t) => tb(t, 'd')).join('')}</div></div></div>
+   <h4 style="font-size:13px;color:var(--soft);margin-bottom:8px">Relaciones (muchos a uno)</h4><div class="rels" style="margin-bottom:18px">${s.rels.map((r) => `<span>${esc(r[0])}[${esc(r[1])}] → ${esc(r[2])}</span>`).join('')}</div>
+   <h4 style="font-size:13px;color:var(--soft);margin-bottom:8px">Medidas DAX (${s.measures.length})</h4>
+   ${Object.entries(groups).map(([g, ms]) => ms.map((m) => `<details class="m"><summary>${esc(m[1])}<small>${esc(g)}</small></summary><pre><code>${esc(m[2])}</code></pre></details>`).join('')).join('')}`;
+}
+function showCase(id, anchor) {
+  const p = P.find((x) => x.id === id); if (!p) return false;
+  const f = FEAT[id];
+  const flow = f ? f.flow : p.cat === 'Panel web' ? [['Fuente', 'Libros de ingresos y costos'], ['ETL', 'Python y JavaScript'], ['Modelo', 'Hechos semanales por técnico'], ['Panel', esc(p.pages)]] : null;
+  $('#caso-in').innerHTML = `<div class="cs-head"><div class="wrap"><a class="back" href="#proyectos">← Volver a proyectos</a><br><span class="tag">${esc(p.cat)} · ${esc(p.client)}</span><h1>${esc(p.title)}</h1><p class="s">${esc(p.summary)}</p>
+   ${flow && !p.etl ? flowHtml(flow) : ''}
+   <div class="jump">${p.demo ? `<a class="btn cyan" href="#demo-${p.id}">Dashboard interactivo</a><a class="btn line" href="#doc-${p.id}">Documentación del modelo</a>` : ''}<span style="align-self:center;color:var(--soft);font-size:14px">Herramientas: ${p.tools.map(esc).join(', ')} · ${esc(p.pages)}</span></div></div></div>
+   <div class="wrap"><div class="cs">
+   <section class="card"><h3>Problema de negocio</h3><p>${esc(p.problem)}</p></section>
+   <section class="card"><h3>Solución</h3><p>${esc(p.solution)}</p></section>
+   <section class="card"><h3>Qué incluye</h3><ul>${p.features.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></section>
+   <section class="card"><h3>Impacto</h3><p>${esc(p.result)}</p></section>
+   ${p.demo ? `<section class="card full" id="a-demo"><div class="rowh"><h3>Dashboard interactivo</h3><p>Réplica con datos ficticios · pestañas y filtros como en Power BI</p></div><div class="pb" id="pb"></div></section>
+   <section class="card full" id="a-doc"><div class="rowh"><h3>Documentación del modelo</h3><p>Estructura de la réplica · mismo diseño que el reporte original</p></div><div id="doc"><p>Cargando…</p></div></section>` : ''}
+   <div class="cs-body">${viewsHtml(p.id)}${p.etl ? ETL : ''}</div>
+   ${p.gallery.length ? `<section class="card full"><h3>${p.demo ? 'Reporte original' : 'Capturas'}</h3><div class="gallery">${p.gallery.map(([s, c]) => `<figure><img src="${s}" alt="${esc(c)}" loading="lazy"><figcaption>${esc(c)}</figcaption></figure>`).join('')}</div></section>` : ''}
+   </div></div>`;
+  if (p.demo) { window.Visor.mount($('#pb'), p.demo); docHtml(p.demo).then((h) => { $('#doc').innerHTML = h; }); }
+  if (VIEWS[p.id]) { showView(p.id, 0); document.querySelectorAll('.vt button').forEach((b) => b.addEventListener('click', () => showView(p.id, +b.dataset.v))); }
+  return true;
+}
+let current = '';
+function route() {
+  const h = location.hash.slice(1);
+  const m = h.match(/^(proyecto|demo|doc)-(.+)$/);
+  if (m && P.some((x) => x.id === m[2])) {
+    if (current !== m[2]) { showCase(m[2]); current = m[2]; }
+    document.body.classList.add('case');
+    const t = m[1] === 'demo' ? $('#a-demo') : m[1] === 'doc' ? $('#a-doc') : null;
+    if (t) setTimeout(() => t.scrollIntoView({ block: 'start' }), 60); else window.scrollTo(0, 0);
+    return;
+  }
+  const was = document.body.classList.contains('case');
+  document.body.classList.remove('case'); current = '';
+  if (was) { const t = document.getElementById(h || 'inicio'); if (t) t.scrollIntoView(); }
+}
+addEventListener('hashchange', route);
+route();
+}
+</script>
+</body>
+</html>
