@@ -4,7 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Portafolio Kevin Melo</title>
-<meta name="claude:search" content="Portafolio de un analista de datos especializado en ETL y Power BI, de estilo minimalista corporativo: fondo claro, tarjetas blancas, azul marino y cian. Presenta un encabezado con propuesta de valor, una barra de tecnologías, tres casos de estudio de punta a punta con diagrama de flujo de datos, problema, impacto y captura del reporte, más proyectos y contacto. Cada caso abre una réplica interactiva con datos ficticios y la documentación del modelo estrella y sus medidas DAX.">
+<meta name="description" content="Portafolio de Kevin Melo Mancilla, Analista de Datos especializado en ETL y Power BI: reportes, paneles web y réplicas interactivas con datos ficticios.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kmelo636-lab.github.io/">
+<meta property="og:title" content="Kevin Melo Mancilla · Analista de Datos | ETL y Power BI">
+<meta property="og:description" content="Reportes Power BI, paneles web y procesos ETL, con réplicas interactivas.">
+<meta property="og:image" content="https://kmelo636-lab.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://kmelo636-lab.github.io/og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <style>
@@ -278,54 +287,54 @@ footer{background:#08090B;color:#64748B;border-top:1px solid #1C2127;padding:14p
 .pb-note,.pb-load,.pb-empty{color:#8D98A5}
 .pb-index{background:#0B0D10}
 </style>
-<script src="js/visor.js"></script>
+<script src="visor.js"></script>
 <script>
 {
 /* Enlaces del encabezado: agregue aquí la URL de GitHub y del CV para mostrar sus botones. */
 const LINKS = { github: '', cv: '' };
 
 const P = [
- {id:'proyeccion', cat:'Power BI', client:'ClaroVTR', title:'Proyección de Ingresos y Facturación', img:'img/fact.jpg', demo:'proyeccion', pages:'5 páginas',
+ {id:'proyeccion', cat:'Power BI', client:'ClaroVTR', title:'Proyección de Ingresos y Facturación', img:'fact.jpg', demo:'proyeccion', pages:'5 páginas',
   short:'Proyección diaria del ingreso por precio y cantidad, comparada con la facturación del cliente al cierre.', tools:['Power BI','DAX','Power Query','SQL'],
   summary:'Modelo que estima el ingreso del proyecto desde la producción diaria y lo contrasta con la facturación real, para anticipar el resultado del mes.',
   problem:'La facturación del cliente se emite con desfase, por lo que la operación no conocía su ingreso real hasta semanas después de ejecutado el trabajo.',
   solution:'Desarrollo de un modelo de proyección basado en las reglas de facturación del mandante (precio por cantidad), con tablas de hechos de proyección y facturación, dimensiones de zona, plataforma y calendario, y un selector de unidad de monto.',
   features:['Proyección frente a facturación, evolución mensual y porcentaje de variación.','Facturación por plataforma y por zona.','Proyección semanal y diaria con técnicos, producción promedio y cierre estimado del mes.','Selector de unidad de monto ($, M$, MM$).'],
   result:'La información de facturación queda disponible con 2 semanas de anticipación respecto de la facturación emitida por el cliente, para el cálculo preliminar del resultado operacional.',
-  gallery:[['img/fact.jpg','Proyección frente a facturación por mes (reporte real, difuminado)']]},
- {id:'productividad', cat:'Power BI', client:'ClaroVTR', title:'Productividad y Asistencia', img:'img/prod.jpg', demo:'productividad', pages:'15 páginas',
+  gallery:[['fact.jpg','Proyección frente a facturación por mes (reporte real, difuminado)']]},
+ {id:'productividad', cat:'Power BI', client:'ClaroVTR', title:'Productividad y Asistencia', img:'prod.jpg', demo:'productividad', pages:'15 páginas',
   short:'Control diario de la producción y asistencia de los técnicos frente a la meta.', tools:['Power BI','DAX','Power Query'],
   summary:'Reporte de seguimiento de la producción del día y del mes por técnico, tecnología de red, zona y empresa prestadora de servicios.',
   problem:'La operación necesitaba controlar a diario la producción y la asistencia de los técnicos y detectar a tiempo los desvíos frente a la meta.',
   solution:'Diseño de un reporte con índice de navegación, medidas de producción promedio, meta ponderada por plataforma, asistencia y móvil equivalente.',
   features:['Técnicos presentes y producción promedio por día frente a la meta.','Resumen mensual por plataforma.','Productividad por técnico y supervisor.','Participación y evaluación por empresa prestadora.'],
   result:'Detección oportuna de días, zonas y técnicos bajo la meta, como respaldo de la gestión diaria de la dotación.',
-  gallery:[['img/prod.jpg','Técnicos presentes y producción diaria (reporte real, difuminado)']]},
- {id:'calidad', cat:'Power BI', client:'ClaroVTR', title:'Calidad Consolidada', img:'img/calidad.jpg', demo:'calidad', pages:'13 páginas',
+  gallery:[['prod.jpg','Técnicos presentes y producción diaria (reporte real, difuminado)']]},
+ {id:'calidad', cat:'Power BI', client:'ClaroVTR', title:'Calidad Consolidada', img:'calidad.jpg', demo:'calidad', pages:'13 páginas',
   short:'Seguimiento de los trabajos repetidos por actividad, zona, supervisor y técnico.', tools:['Power BI','DAX','Power Query'],
   summary:'Reporte que mide la calidad del servicio desde lo diario hasta lo acumulado del mes, con detalle hasta el técnico.',
   problem:'Los trabajos que deben repetirse por fallas afectan los indicadores de calidad exigidos por el cliente y debían controlarse en todos los niveles de la operación.',
   solution:'Desarrollo de un modelo con dos tablas de hechos (calidad por zona y por técnico), calendario en DAX y medidas de calidad diaria, mensual y acumulada.',
   features:['Calidad diaria y mensual frente a la meta.','Calidad acumulada del mes por zona.','Repetición por actividad.','Calidad por supervisor y técnico.'],
   result:'Identificación de dónde se concentran las fallas, con detalle por técnico para el seguimiento en terreno y la aplicación de las sanciones que correspondan.',
-  gallery:[['img/calidad.jpg','Calidad acumulada y anual (reporte real, difuminado)']]},
- {id:'millicom', cat:'Power BI', client:'Millicom (ex Telefónica Chile)', title:'Atención al Cliente y Planta Externa', img:'img/m_pext.jpg', demo:'millicom', pages:'17 páginas',
+  gallery:[['calidad.jpg','Calidad acumulada y anual (reporte real, difuminado)']]},
+ {id:'millicom', cat:'Power BI', client:'Millicom (ex Telefónica Chile)', title:'Atención al Cliente y Planta Externa', img:'m_pext.jpg', demo:'millicom', pages:'17 páginas',
   short:'Proyección, valorización e indicadores de calidad de dos proyectos con reglas de pago distintas.', tools:['Power BI','DAX','Power Query','SQL'],
   summary:'Reporte con una sección por proyecto que proyecta y valoriza los ingresos y mide la productividad y la calidad que afectan la facturación.',
   problem:'Los proyectos de atención al cliente en domicilio y de planta externa se facturan con reglas distintas y la operación necesitaba anticipar ingresos y controlar los indicadores que afectan el pago.',
   solution:'Modelo con valorización por puntos de baremo, proyección por tipo de trabajo, facturación por proyecto e indicadores de calidad en formato largo.',
   features:['Proyección y facturación de atención al cliente por servicio.','Productividad en puntos de baremo por técnico-día.','Indicadores exigidos por el cliente: infancias, averías, completitud y velocidad.','Proyección y productividad semanal de planta externa.'],
   result:'Anticipación de los ingresos de ambos proyectos y vínculo directo entre cada indicador y su efecto en la facturación.',
-  gallery:[['img/m_atc.jpg','Proyección de atención al cliente (reporte real, difuminado)'],['img/m_pext.jpg','Proyección de planta externa (reporte real, difuminado)']]},
- {id:'seguridad', cat:'Power BI', client:'Traza · todos los proyectos', title:'Gestión de Seguridad en Terreno', img:'img/ast.jpg', demo:'seguridad', pages:'6 páginas',
+  gallery:[['m_atc.jpg','Proyección de atención al cliente (reporte real, difuminado)'],['m_pext.jpg','Proyección de planta externa (reporte real, difuminado)']]},
+ {id:'seguridad', cat:'Power BI', client:'Traza · todos los proyectos', title:'Gestión de Seguridad en Terreno', img:'ast.jpg', demo:'seguridad', pages:'6 páginas',
   short:'Cumplimiento de los formularios de seguridad por proyecto, supervisor y técnico.', tools:['Power BI','DAX','Integración de formularios'],
   summary:'Reporte que integra los formularios de seguridad con las actividades ejecutadas para medir el cumplimiento en toda la empresa.',
   problem:'Prevención de riesgos necesitaba verificar, en todos los proyectos, que cada actividad en terreno contara con sus formularios de seguridad firmados.',
   solution:'Integración de los formularios con la dotación y medidas de cumplimiento frente a la meta, con buscadores por supervisor y técnico.',
   features:['Análisis seguro de trabajo, charlas, revisión de protección personal y visitas a terreno.','Cumplimiento mensual frente a la meta.','Estado por proyecto, supervisor y técnico.'],
   result:'Cumplimiento de seguridad visible en toda la empresa y apoyo directo a las auditorías de prevención de riesgos.',
-  gallery:[['img/ast.jpg','Formularios frente a actividades (reporte real, difuminado)']]},
- {id:'gestion', cat:'Panel web', client:'ClaroVTR y DIRECTV', title:'Panel de Control de Gestión', img:'img/gestion/resumen.jpg', pages:'9 vistas',
+  gallery:[['ast.jpg','Formularios frente a actividades (reporte real, difuminado)']]},
+ {id:'gestion', cat:'Panel web', client:'ClaroVTR y DIRECTV', title:'Panel de Control de Gestión', img:'resumen.jpg', pages:'9 vistas',
   short:'Resultado operacional semanal: ingresos, costos y desempeño de cada técnico en un solo panel.', tools:['HTML','JavaScript','Python','SheetJS'],
   summary:'Panel web autocontenido que integra ingresos, costos y resultado operacional por semana, centro de costo, tecnología de red y técnico.',
   problem:'Se necesitaba ver en un solo lugar la rentabilidad semanal del proyecto, cruzando ingresos, costos y desempeño de más de un centenar de técnicos.',
@@ -333,7 +342,7 @@ const P = [
   features:['Resultado operacional en cascada.','Proyección del mes, ingresos y costos por centro de costo y por cuenta.','Indicadores por técnico y alertas por desvío.','Vista del personal administrativo con acceso restringido y costos cifrados.'],
   result:'Apoyo a la toma de decisiones dentro de cada período, sin esperar el cierre contable.',
   gallery:[]},
- {id:'directv', cat:'Panel web', client:'DIRECTV', title:'Proyección de Ingresos e Incentivos', img:'img/d_resumen.jpg', pages:'5 vistas',
+ {id:'directv', cat:'Panel web', client:'DIRECTV', title:'Proyección de Ingresos e Incentivos', img:'d_resumen.jpg', pages:'5 vistas',
   short:'Pagos e incentivos por desempeño para la puesta en marcha de la operación domiciliaria.', tools:['JavaScript','SQL','MySQL'],
   summary:'Panel de pagos e incentivos según el desempeño diario de la operación, con análisis de presupuestos e ingresos.',
   problem:'La puesta en marcha de la operación domiciliaria requería controlar los ingresos y dar seguimiento a los indicadores de desempeño de los técnicos.',
@@ -341,7 +350,7 @@ const P = [
   features:['Órdenes, valor, incentivo y total por período y por técnico.','Ingresos por tipo de negocio y actividad.','Evaluación de tiempo de atención, calidad y tramos de pago.'],
   result:'Cálculo transparente de pagos e incentivos y seguimiento del presupuesto desde el inicio de la operación.',
   gallery:[]},
- {id:'comando', cat:'Panel web', client:'Traza · Centro de Comando', title:'Control de Centro de Comando', img:'img/comando.jpg', pages:'Aplicación interna',
+ {id:'comando', cat:'Panel web', client:'Traza · Centro de Comando', title:'Control de Centro de Comando', img:'comando.jpg', pages:'Aplicación interna',
   short:'Registro y análisis de las novedades del turno con número de caso único.', tools:['JavaScript','Gestión de roles'],
   summary:'Aplicación de registro y análisis de las novedades de cada turno, con permisos según el rol de cada usuario.',
   problem:'Las novedades del turno (atrasos, técnicos sin producción, casos escalados e inicios tardíos) se registraban en planillas dispersas y sin seguimiento.',
@@ -349,7 +358,7 @@ const P = [
   features:['Registro de eventualidades, técnicos sin producción, casos escalados e inicios tardíos.','Cumplimiento automático de cada caso.','Análisis por motivo, zona y supervisor.'],
   result:'Trazabilidad completa de cada caso y análisis de las causas más frecuentes.',
   gallery:[]},
- {id:'etl', cat:'ETL', client:'Todos los proyectos', title:'Ingeniería de Datos (ETL)', img:'img/etl.jpg', pages:'Procesos',
+ {id:'etl', cat:'ETL', client:'Todos los proyectos', title:'Ingeniería de Datos (ETL)', img:'etl.jpg', pages:'Procesos',
   short:'Extracción, validación y transformación que alimentan cada reporte y panel.', tools:['Python','SQL','Power Query','JavaScript'],
   summary:'Antes de cada reporte hay un proceso de extracción, transformación y carga que convierte archivos dispersos en un modelo confiable.',
   problem:'Los datos llegan desde exportaciones de la plataforma de órdenes, la facturación del mandante, costos, dotación y bases MySQL, con formatos y calidades distintas.',
@@ -404,25 +413,25 @@ const VIEWS = {
  gestion: {filters:'Técnico (nombre o RUT), período, semana, centro de costo, empresa (ClaroVTR o DIRECTV), estado del técnico (operativo o inoperativo), plataforma, cargo y unidad de montos ($, M$, MM$).',
   extra:['Exportación a Excel en cada tabla de detalle.','Vista del personal administrativo protegida con usuario y contraseña, con los costos cifrados.','Aviso de confidencialidad de uso interno.'],
   v:[
-  ['Resumen Mensual','img/gestion/resumen.jpg',['Ingresos, costos y resultado operacional del mes, con las semanas cargadas.','Cascada desde los ingresos hasta el resultado, por agrupación de costo.','Resumen semanal: días, técnicos, ingresos por cliente, incentivos, margen y producción promedio en unidades generadoras de ingreso.','Evolución semanal y distribución por categoría de técnico.']],
-  ['Resultado Operacional','img/gestion/resultado.jpg',['Técnicos con resultado bajo su costo e ingreso por día efectivo.','Cascada del resultado operacional.','Resultado y margen por centro de costo y por categoría de técnico.']],
-  ['Proyección del Mes','img/gestion/proyeccion.jpg',['Ingreso, costo y resultado proyectados al cierre, junto al avance real a la fecha.','Real frente a proyectado por semana.','Costo proyectado por agrupación y escenarios de ingreso del cliente.','Proyección por técnico con su categoría proyectada.']],
-  ['Ingresos','img/gestion/ingresos.jpg',['Ingreso total por fuente: ClaroVTR, DIRECTV e incentivos adicionales.','Ingreso promedio por técnico y técnicos sin ingreso.','Ingreso por semana, centro de costo, plataforma y zona.','Tendencia de cada técnico (sube, estable o baja) y detalle con órdenes, producción, calidad y asistencia.']],
-  ['Costos','img/gestion/costos.jpg',['Costo total, costo fijo, costo por día efectivo y días perdidos.','Costo por centro de costo, por semana (fijo y variable) y por agrupación.','Distribución y desglose por cuenta contable.']],
-  ['KPI Técnico','img/gestion/productividad.jpg',['Producción promedio, calidad y asistencia por plataforma.','Técnicos sobre y bajo la meta de producción y de calidad por semana.','Asistencia y días efectivos por semana.','Evolución de cada técnico (mejora, estable o empeora) y su ubicación según producción y calidad.']],
-  ['Detalle por Técnico','img/gestion/tecnicos.jpg',['Ingreso, costo, resultado y margen de cada técnico.','Ficha individual comparada con el promedio de su centro de costo y del equipo.','Evolución semanal con días trabajados, licencias, vacaciones, producción y calidad.','Costo por agrupación y principales cuentas del técnico.']],
-  ['Alertas','img/gestion/alertas.jpg',['Técnicos en alerta y relación entre costo variable e ingreso del equipo.','Exceso sobre el margen del equipo y principal cuenta de desvío.','Alertas por centro de costo y nivel (sin ingreso, alta y media).','Detalle por técnico y cuenta con desvío.']],
-  ['BackOffice','img/gestion/backoffice.jpg',['Acceso restringido con usuario y contraseña.','Costo del personal administrativo, cantidad de personas y costo promedio.','Costo por agrupación, cargo y semana, y su distribución por técnico.','Costo por persona (vacaciones, gastos del personal, bonos, horas extra, combustible y vehículos) y detalle por cuenta.']]]},
+  ['Resumen Mensual','resumen.jpg',['Ingresos, costos y resultado operacional del mes, con las semanas cargadas.','Cascada desde los ingresos hasta el resultado, por agrupación de costo.','Resumen semanal: días, técnicos, ingresos por cliente, incentivos, margen y producción promedio en unidades generadoras de ingreso.','Evolución semanal y distribución por categoría de técnico.']],
+  ['Resultado Operacional','resultado.jpg',['Técnicos con resultado bajo su costo e ingreso por día efectivo.','Cascada del resultado operacional.','Resultado y margen por centro de costo y por categoría de técnico.']],
+  ['Proyección del Mes','proyeccion.jpg',['Ingreso, costo y resultado proyectados al cierre, junto al avance real a la fecha.','Real frente a proyectado por semana.','Costo proyectado por agrupación y escenarios de ingreso del cliente.','Proyección por técnico con su categoría proyectada.']],
+  ['Ingresos','ingresos.jpg',['Ingreso total por fuente: ClaroVTR, DIRECTV e incentivos adicionales.','Ingreso promedio por técnico y técnicos sin ingreso.','Ingreso por semana, centro de costo, plataforma y zona.','Tendencia de cada técnico (sube, estable o baja) y detalle con órdenes, producción, calidad y asistencia.']],
+  ['Costos','costos.jpg',['Costo total, costo fijo, costo por día efectivo y días perdidos.','Costo por centro de costo, por semana (fijo y variable) y por agrupación.','Distribución y desglose por cuenta contable.']],
+  ['KPI Técnico','productividad.jpg',['Producción promedio, calidad y asistencia por plataforma.','Técnicos sobre y bajo la meta de producción y de calidad por semana.','Asistencia y días efectivos por semana.','Evolución de cada técnico (mejora, estable o empeora) y su ubicación según producción y calidad.']],
+  ['Detalle por Técnico','tecnicos.jpg',['Ingreso, costo, resultado y margen de cada técnico.','Ficha individual comparada con el promedio de su centro de costo y del equipo.','Evolución semanal con días trabajados, licencias, vacaciones, producción y calidad.','Costo por agrupación y principales cuentas del técnico.']],
+  ['Alertas','alertas.jpg',['Técnicos en alerta y relación entre costo variable e ingreso del equipo.','Exceso sobre el margen del equipo y principal cuenta de desvío.','Alertas por centro de costo y nivel (sin ingreso, alta y media).','Detalle por técnico y cuenta con desvío.']],
+  ['BackOffice','backoffice.jpg',['Acceso restringido con usuario y contraseña.','Costo del personal administrativo, cantidad de personas y costo promedio.','Costo por agrupación, cargo y semana, y su distribución por técnico.','Costo por persona (vacaciones, gastos del personal, bonos, horas extra, combustible y vehículos) y detalle por cuenta.']]]},
  directv: {filters:'Período, año y unidad de montos.', extra:['Datos desde la base MySQL de órdenes de trabajo del proyecto.','Exportación a Excel de cada tabla.','Satisfacción del cliente considerada al 100% mientras no existe el dato de encuesta.'],
   v:[
-  ['Resumen','img/d_resumen.jpg',['Resumen por período: órdenes de trabajo, valor, incentivo por indicadores y total.','Pagos por técnico del período seleccionado.']],
-  ['Actividad y Negocio','img/d_negocio.jpg',['Valor por tipo de negocio: internet, televisión postpago, televisión prepago y edificios.','Total por negocio (valor más incentivo).','Valor por actividad.']],
+  ['Resumen','d_resumen.jpg',['Resumen por período: órdenes de trabajo, valor, incentivo por indicadores y total.','Pagos por técnico del período seleccionado.']],
+  ['Actividad y Negocio','d_negocio.jpg',['Valor por tipo de negocio: internet, televisión postpago, televisión prepago y edificios.','Total por negocio (valor más incentivo).','Valor por actividad.']],
   ['Evaluación KPI',null,['Evaluación de cada técnico en tiempo de atención y calidad.','Asignación del tramo de pago según el desempeño.']],
   ['Parámetros',null,['Valores por actividad y tramos de incentivo que usa el cálculo de pagos.']],
   ['Reportes',null,['Reportes de pagos e incentivos listos para exportar.']]]},
  comando: {filters:'Permisos según el rol de cada usuario.', extra:['Número de caso único por tipo de registro.','Cada tipo de registro se guarda en su propia tabla.'],
   v:[
-  ['Registrar','img/comando.jpg',['Eventualidades: atrasos, ausencias, siniestros, reuniones y otras novedades del turno.','Productividad cero: técnicos sin producción en el día y las órdenes que derivaron.','Casos escalados y excepciones.','Inicio tardío: primera ejecución del día, con cumplimiento calculado automáticamente.']],
+  ['Registrar','comando.jpg',['Eventualidades: atrasos, ausencias, siniestros, reuniones y otras novedades del turno.','Productividad cero: técnicos sin producción en el día y las órdenes que derivaron.','Casos escalados y excepciones.','Inicio tardío: primera ejecución del día, con cumplimiento calculado automáticamente.']],
   ['Edición',null,['Corrección de registros existentes, buscados por su número de caso.']],
   ['Análisis',null,['Análisis de los casos por motivo, zona y supervisor.']],
   ['Datos',null,['Consulta de todos los registros por tipo.']],
@@ -442,7 +451,7 @@ function showView(id, i) {
 }
 let SPECS = null;
 async function docHtml(key) {
-  try { SPECS = SPECS || await (await fetch('data/specs.json')).json(); } catch (e) { return '<p>No se pudo cargar la documentación.</p>'; }
+  try { SPECS = SPECS || await (await fetch('specs.json')).json(); } catch (e) { return '<p>No se pudo cargar la documentación.</p>'; }
   const s = SPECS.find((x) => x.key === key); if (!s) return '';
   const tb = (t, cls) => `<div class="tbl ${cls}"><b>${esc(t)}</b><span>${s.tables[t].map(esc).join(' · ')}</span></div>`;
   const facts = Object.keys(s.tables).filter((t) => t.startsWith('f')), dims = Object.keys(s.tables).filter((t) => t.startsWith('d'));
